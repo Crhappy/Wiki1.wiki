@@ -1,9 +1,9 @@
-## Getting Started
+## 研一
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [上学期](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+    * [图书情报基础平时作业](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [学习心得](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [下学期](http://onevcat.github.io/Kingfisher/)
 
 ## Migration Guide
 
